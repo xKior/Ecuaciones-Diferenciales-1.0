@@ -112,7 +112,7 @@ La aplicación incluye ejemplos precargados que puedes hacer clic para resolver 
 ## 📚 Estructura del Proyecto
 
 ```
-josue/
+
 ├── app.py                 # Aplicación Flask principal
 ├── requirements.txt       # Dependencias del proyecto
 ├── README.md             # Este archivo
